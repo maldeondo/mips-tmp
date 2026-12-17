@@ -44,6 +44,8 @@ FOR_LOOP_2:
 		dadd r5,r5,r10
 		dadd r5,r5,r12
 		dadd r5,r5,r14
+
+		daddi r2,r2,4
 	
 		j FOR_LOOP_2
 		nop
