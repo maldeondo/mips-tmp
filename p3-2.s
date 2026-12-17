@@ -35,7 +35,7 @@ FOR_LOOP_2:
 
 		daddi r2,r2,1
 
-		dsll r9,r9,2
+		dsll r9,r2,2
 		lw r10,array+4(r9)
 		dmul r11,r10,r10
 		dadd r5,r5,r11
